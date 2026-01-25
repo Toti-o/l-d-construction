@@ -3,8 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LD Welding & Fabrication Co. | Professional Ship Repair & Metal Fabrication</title>
-    <meta name="description" content="LD Welding & Fabrication: 25+ years in ship repair & welding. Certified, insured, and serving Hampton Roads, VA, and Florida. Quality pipe welding, structural fabrication, and repairs.">
+    <title>LD Welding & Fabrication Co. | Ship Repair & Metal Fabrication | Virginia & Florida</title>
+    <meta name="description" content="25+ years in ship repair & welding. Licensed, insured VSRA member serving NASSCO, BAE Systems, and shipyards in Hampton Roads, VA, and Florida. Precision pipe welding, structural fabrication, and modifications.">
+    <meta property="og:title" content="LD Welding & Fabrication Co. | Professional Ship Repair">
+    <meta property="og:description" content="Defect-free, on-time welding & fabrication for prime contractors. Serving Hampton Roads and Florida.">
+    <meta property="og:type" content="website">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,461 +24,120 @@
             --shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
             --transition: all 0.3s ease;
         }
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        html {
-            scroll-behavior: smooth;
-        }
-        body {
-            font-family: 'Roboto', sans-serif;
-            line-height: 1.6;
-            color: var(--text-dark);
-            background-color: var(--white);
-            overflow-x: hidden;
-        }
-        h1, h2, h3, h4, h5 {
-            font-family: 'Montserrat', sans-serif;
-            font-weight: 700;
-            line-height: 1.3;
-            margin-bottom: 1rem;
-            color: var(--primary-blue);
-        }
-        a {
-            text-decoration: none;
-            color: inherit;
-            transition: var(--transition);
-        }
-        .container {
-            width: 100%;
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
-        .btn {
-            display: inline-block;
-            background-color: var(--accent-weld);
-            color: var(--primary-blue);
-            padding: 12px 28px;
-            border-radius: 4px;
-            font-weight: 600;
-            border: none;
-            cursor: pointer;
-            transition: var(--transition);
-            font-size: 1rem;
-            text-align: center;
-        }
-        .btn:hover {
-            background-color: #e67e22;
-            transform: translateY(-2px);
-            box-shadow: var(--shadow);
-        }
-        .btn-secondary {
-            background-color: transparent;
-            color: var(--accent-weld);
-            border: 2px solid var(--accent-weld);
-        }
-        .btn-secondary:hover {
-            background-color: var(--accent-weld);
-            color: var(--white);
-        }
-        section {
-            padding: 80px 0;
-        }
-        .section-title {
-            text-align: center;
-            margin-bottom: 50px;
-            position: relative;
-        }
-        .section-title h2 {
-            font-size: 2.5rem;
-            display: inline-block;
-            padding-bottom: 15px;
-        }
-        .section-title h2:after {
-            content: '';
-            position: absolute;
-            width: 70px;
-            height: 4px;
-            background-color: var(--accent-weld);
-            bottom: 0;
-            left: 50%;
-            transform: translateX(-50%);
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Roboto', sans-serif; line-height: 1.6; color: var(--text-dark); background-color: var(--white); overflow-x: hidden; }
+        h1, h2, h3, h4, h5 { font-family: 'Montserrat', sans-serif; font-weight: 700; line-height: 1.3; margin-bottom: 1rem; color: var(--primary-blue); }
+        a { text-decoration: none; color: inherit; transition: var(--transition); }
+        .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        .btn { display: inline-block; background-color: var(--accent-weld); color: var(--primary-blue); padding: 12px 28px; border-radius: 4px; font-weight: 600; border: none; cursor: pointer; transition: var(--transition); font-size: 1rem; text-align: center; }
+        .btn:hover { background-color: #e67e22; transform: translateY(-2px); box-shadow: var(--shadow); }
+        .btn-secondary { background-color: transparent; color: var(--accent-weld); border: 2px solid var(--accent-weld); }
+        .btn-secondary:hover { background-color: var(--accent-weld); color: var(--white); border-color: var(--accent-weld); }
+        section { padding: 80px 0; }
+        .section-title { text-align: center; margin-bottom: 50px; position: relative; }
+        .section-title h2 { font-size: 2.5rem; display: inline-block; padding-bottom: 15px; }
+        .section-title h2:after { content: ''; position: absolute; width: 70px; height: 4px; background-color: var(--accent-weld); bottom: 0; left: 50%; transform: translateX(-50%); }
         /* HEADER & NAVIGATION */
-        header {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            background-color: rgba(255, 255, 255, 0.98);
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-            z-index: 1000;
-            transition: var(--transition);
-        }
-        .header-container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 15px 20px;
-        }
-        .logo {
-            display: flex;
-            align-items: center;
-        }
-        .logo-text {
-            font-family: 'Montserrat', sans-serif;
-            font-weight: 700;
-            font-size: 1.8rem;
-            color: var(--primary-blue);
-        }
-        .logo-text span {
-            color: var(--accent-weld);
-        }
-        .logo-subtitle {
-            font-size: 0.8rem;
-            color: var(--text-light);
-            margin-left: 10px;
-            border-left: 1px solid #ddd;
-            padding-left: 10px;
-        }
-        .nav-links {
-            display: flex;
-            list-style: none;
-        }
-        .nav-links li {
-            margin-left: 30px;
-        }
-        .nav-links a {
-            font-weight: 500;
-            position: relative;
-            padding: 5px 0;
-        }
-        .nav-links a:after {
-            content: '';
-            position: absolute;
-            width: 0;
-            height: 2px;
-            background-color: var(--accent-weld);
-            bottom: 0;
-            left: 0;
-            transition: var(--transition);
-        }
-        .nav-links a:hover:after,
-        .nav-links a.active:after {
-            width: 100%;
-        }
-        .mobile-menu-btn {
-            display: none;
-            font-size: 1.5rem;
-            background: none;
-            border: none;
-            color: var(--primary-blue);
-            cursor: pointer;
-        }
+        header { position: fixed; top: 0; left: 0; width: 100%; background-color: rgba(255, 255, 255, 0.98); box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); z-index: 1000; transition: var(--transition); }
+        .header-container { display: flex; justify-content: space-between; align-items: center; padding: 15px 20px; }
+        .logo { display: flex; align-items: center; }
+        .logo-text { font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 1.8rem; color: var(--primary-blue); }
+        .logo-text span { color: var(--accent-weld); }
+        .logo-subtitle { font-size: 0.8rem; color: var(--text-light); margin-left: 10px; border-left: 1px solid #ddd; padding-left: 10px; flex-shrink: 0; }
+        .nav-links { display: flex; list-style: none; }
+        .nav-links li { margin-left: 30px; }
+        .nav-links a { font-weight: 500; position: relative; padding: 5px 0; }
+        .nav-links a:after { content: ''; position: absolute; width: 0; height: 2px; background-color: var(--accent-weld); bottom: 0; left: 0; transition: var(--transition); }
+        .nav-links a:hover:after, .nav-links a.active:after { width: 100%; }
+        .mobile-menu-btn { display: none; font-size: 1.5rem; background: none; border: none; color: var(--primary-blue); cursor: pointer; }
         /* HERO SECTION */
-        .hero {
-            background: linear-gradient(rgba(10, 43, 90, 0.85), rgba(10, 43, 90, 0.9)), url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80');
-            background-size: cover;
-            background-position: center;
-            color: var(--white);
-            text-align: center;
-            padding: 180px 0 120px;
-            margin-top: 70px;
-        }
-        .hero h1 {
-            font-size: 3.5rem;
-            color: var(--white);
-            margin-bottom: 20px;
-            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
-        }
-        .hero p {
-            font-size: 1.3rem;
-            max-width: 800px;
-            margin: 0 auto 40px;
-            opacity: 0.9;
-        }
-        .hero-btns {
-            display: flex;
-            justify-content: center;
-            gap: 20px;
-            flex-wrap: wrap;
-        }
+        .hero { background: linear-gradient(rgba(10, 43, 90, 0.85), rgba(10, 43, 90, 0.9)), url('images/10.jpg'); background-size: cover; background-position: center; color: var(--white); text-align: center; padding: 180px 0 120px; margin-top: 70px; }
+        .hero h1 { font-size: 3.5rem; color: var(--white); margin-bottom: 20px; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3); }
+        .hero p { font-size: 1.3rem; max-width: 800px; margin: 0 auto 40px; opacity: 0.9; }
+        .hero-btns { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
         /* ABOUT SECTION */
-        .about-content {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 50px;
-            align-items: center;
-        }
-        .about-img {
-            border-radius: 8px;
-            overflow: hidden;
-            box-shadow: var(--shadow);
-        }
-        .about-img img {
-            width: 100%;
-            height: auto;
-            display: block;
-            transition: transform 0.5s ease;
-        }
-        .about-img:hover img {
-            transform: scale(1.03);
-        }
-        .about-text h3 {
-            font-size: 1.8rem;
-            margin-bottom: 20px;
-        }
-        .stats {
-            display: flex;
-            justify-content: space-between;
-            margin-top: 30px;
-            text-align: center;
-        }
-        .stat-item h4 {
-            font-size: 2.5rem;
-            color: var(--accent-weld);
-            margin-bottom: 5px;
-        }
+        .about-content { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+        .about-img { border-radius: 8px; overflow: hidden; box-shadow: var(--shadow); }
+        .about-img img { width: 100%; height: auto; display: block; transition: transform 0.5s ease; }
+        .about-img:hover img { transform: scale(1.03); }
+        .about-text h3 { font-size: 1.8rem; margin-bottom: 20px; }
+        .stats { display: flex; justify-content: space-between; margin-top: 30px; text-align: center; }
+        .stat-item h4 { font-size: 2.5rem; color: var(--accent-weld); margin-bottom: 5px; }
         /* SERVICES SECTION */
-        .services {
-            background-color: var(--light-bg);
-        }
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
-        }
-        .service-card {
-            background-color: var(--white);
-            padding: 30px;
-            border-radius: 8px;
-            box-shadow: var(--shadow);
-            transition: var(--transition);
-            text-align: center;
-        }
-        .service-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
-        }
-        .service-icon {
-            font-size: 3rem;
-            color: var(--accent-weld);
-            margin-bottom: 20px;
-        }
-        .service-card h3 {
-            font-size: 1.5rem;
-            margin-bottom: 15px;
-        }
+        .services { background-color: var(--light-bg); }
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .service-card { background-color: var(--white); padding: 30px; border-radius: 8px; box-shadow: var(--shadow); transition: var(--transition); text-align: center; }
+        .service-card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1); }
+        .service-icon { font-size: 3rem; color: var(--accent-weld); margin-bottom: 20px; }
+        .service-card h3 { font-size: 1.5rem; margin-bottom: 15px; }
         /* GALLERY SECTION */
-        .gallery-filter {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-bottom: 40px;
-        }
-        .filter-btn {
-            padding: 8px 20px;
-            background: none;
-            border: 1px solid #ddd;
-            border-radius: 30px;
-            cursor: pointer;
-            transition: var(--transition);
-            font-weight: 500;
-        }
-        .filter-btn.active,
-        .filter-btn:hover {
-            background-color: var(--accent-weld);
-            color: var(--white);
-            border-color: var(--accent-weld);
-        }
-        .gallery-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-            gap: 20px;
-        }
-        .gallery-item {
-            position: relative;
-            border-radius: 8px;
-            overflow: hidden;
-            height: 250px;
-            box-shadow: var(--shadow);
-        }
-        .gallery-item img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.5s ease;
-        }
-        .gallery-item:hover img {
-            transform: scale(1.1);
-        }
-        .gallery-overlay {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            background: linear-gradient(to top, rgba(10, 43, 90, 0.9), transparent);
-            color: var(--white);
-            padding: 20px;
-            transform: translateY(100%);
-            transition: var(--transition);
-        }
-        .gallery-item:hover .gallery-overlay {
-            transform: translateY(0);
-        }
+        .gallery-filter { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-bottom: 40px; }
+        .filter-btn { padding: 8px 20px; background: none; border: 1px solid #ddd; border-radius: 30px; cursor: pointer; transition: var(--transition); font-weight: 500; }
+        .filter-btn.active, .filter-btn:hover { background-color: var(--accent-weld); color: var(--white); border-color: var(--accent-weld); }
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+        .gallery-item { position: relative; border-radius: 8px; overflow: hidden; height: 250px; box-shadow: var(--shadow); }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
+        .gallery-item:hover img { transform: scale(1.1); }
+        .gallery-overlay { position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, rgba(10, 43, 90, 0.9), transparent); color: var(--white); padding: 20px; transform: translateY(100%); transition: var(--transition); }
+        .gallery-item:hover .gallery-overlay { transform: translateY(0); }
         /* CONTACT & MAP SECTION */
-        .contact-container {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 50px;
-        }
-        .contact-info h3 {
-            margin-bottom: 20px;
-        }
-        .contact-detail {
-            display: flex;
-            align-items: flex-start;
-            margin-bottom: 25px;
-        }
-        .contact-icon {
-            font-size: 1.5rem;
-            color: var(--accent-weld);
-            margin-right: 15px;
-            margin-top: 5px;
-        }
-        #map {
-            height: 400px;
-            border-radius: 8px;
-            overflow: hidden;
-            box-shadow: var(--shadow);
-        }
+        .contact-container { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+        .contact-info h3 { margin-bottom: 20px; }
+        .contact-detail { display: flex; align-items: flex-start; margin-bottom: 25px; }
+        .contact-icon { font-size: 1.5rem; color: var(--accent-weld); margin-right: 15px; margin-top: 5px; flex-shrink: 0; }
+        /* SIMPLE MAP EMBED STYLE */
+        .simple-map-container { border-radius: 8px; overflow: hidden; box-shadow: var(--shadow); margin-bottom: 25px; }
+        .simple-map-container iframe { width: 100%; min-height: 300px; height: 30vh; border: none; display: block; }
         /* LEAD CAPTURE FORM */
-        .lead-form {
-            background-color: var(--light-bg);
-            padding: 50px;
-            border-radius: 8px;
-            box-shadow: var(--shadow);
-        }
-        .form-group {
-            margin-bottom: 20px;
-        }
-        .form-group label {
-            display: block;
-            margin-bottom: 8px;
-            font-weight: 500;
-        }
-        .form-control {
-            width: 100%;
-            padding: 12px 15px;
-            border: 1px solid #ddd;
-            border-radius: 4px;
-            font-family: 'Roboto', sans-serif;
-            font-size: 1rem;
-            transition: var(--transition);
-        }
-        .form-control:focus {
-            outline: none;
-            border-color: var(--accent-weld);
-            box-shadow: 0 0 0 3px rgba(243, 156, 18, 0.2);
-        }
-        textarea.form-control {
-            min-height: 150px;
-            resize: vertical;
-        }
+        .lead-form { background-color: var(--light-bg); padding: 50px; border-radius: 8px; box-shadow: var(--shadow); }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 8px; font-weight: 500; }
+        .form-control { width: 100%; padding: 12px 15px; border: 1px solid #ddd; border-radius: 4px; font-family: 'Roboto', sans-serif; font-size: 1rem; transition: var(--transition); }
+        .form-control:focus { outline: none; border-color: var(--accent-weld); box-shadow: 0 0 0 3px rgba(243, 156, 18, 0.2); }
+        textarea.form-control { min-height: 150px; resize: vertical; }
+        .lead-form .btn { width: 100%; display: block; }
         /* FOOTER */
-        footer {
-            background-color: var(--primary-blue);
-            color: var(--white);
-            padding: 60px 0 30px;
-        }
-        .footer-container {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 40px;
-            margin-bottom: 40px;
-        }
-        .footer-logo {
-            font-size: 2rem;
-            font-weight: 700;
-            margin-bottom: 15px;
-        }
-        .footer-links h4,
-        .footer-contact h4 {
-            font-size: 1.3rem;
-            margin-bottom: 20px;
-            color: var(--white);
-        }
-        .footer-links ul {
-            list-style: none;
-        }
-        .footer-links li {
-            margin-bottom: 10px;
-        }
-        .footer-links a:hover {
-            color: var(--accent-weld);
-            padding-left: 5px;
-        }
-        .social-links {
-            display: flex;
-            gap: 15px;
-            margin-top: 20px;
-        }
-        .social-links a {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 40px;
-            height: 40px;
-            background-color: rgba(255, 255, 255, 0.1);
-            border-radius: 50%;
-            font-size: 1.2rem;
-            transition: var(--transition);
-        }
-        .social-links a:hover {
-            background-color: var(--accent-weld);
-            transform: translateY(-3px);
-        }
-        .copyright {
-            text-align: center;
-            padding-top: 30px;
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-            font-size: 0.9rem;
-            opacity: 0.7;
-        }
+        footer { background-color: var(--primary-blue); color: var(--white); padding: 60px 0 30px; }
+        .footer-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; margin-bottom: 40px; }
+        .footer-logo { font-size: 2rem; font-weight: 700; margin-bottom: 15px; }
+        .footer-links h4, .footer-contact h4 { font-size: 1.3rem; margin-bottom: 20px; color: var(--white); }
+        .footer-links ul { list-style: none; }
+        .footer-links li { margin-bottom: 10px; }
+        .footer-links a:hover { color: var(--accent-weld); }
+        .footer-contact p { display: flex; align-items: flex-start; margin-bottom: 12px; line-height: 1.5; }
+        .footer-contact i { color: var(--accent-weld); margin-right: 12px; margin-top: 3px; flex-shrink: 0; width: 16px; text-align: center; }
+        .footer-contact a:hover { color: var(--accent-weld); }
+        .social-links { display: flex; gap: 15px; margin-top: 20px; }
+        .social-links a { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; background-color: rgba(255, 255, 255, 0.1); border-radius: 50%; font-size: 1.2rem; transition: var(--transition); }
+        .social-links a:hover { background-color: var(--accent-weld); transform: translateY(-3px); }
+        .copyright { text-align: center; padding-top: 30px; border-top: 1px solid rgba(255, 255, 255, 0.1); font-size: 0.9rem; opacity: 0.7; }
         /* RESPONSIVE DESIGN */
         @media (max-width: 992px) {
             .hero h1 { font-size: 2.8rem; }
             .about-content { grid-template-columns: 1fr; }
             .contact-container { grid-template-columns: 1fr; }
-            #map { order: -1; height: 350px; }
+            .simple-map-container iframe { height: 35vh; }
         }
         @media (max-width: 768px) {
             .mobile-menu-btn { display: block; }
             .nav-links {
-                position: fixed;
-                top: 70px;
-                left: 0;
-                width: 100%;
-                background-color: var(--white);
-                flex-direction: column;
-                align-items: center;
-                padding: 20px 0;
-                box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
-                transform: translateY(-150%);
-                transition: transform 0.5s ease;
-                z-index: 999;
+                position: fixed; top: 70px; left: 0; width: 100%; background-color: var(--white);
+                flex-direction: column; align-items: center; padding: 20px 0;
+                box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1); transform: translateY(-150%);
+                transition: transform 0.5s ease; z-index: 999;
             }
             .nav-links.active { transform: translateY(0); }
-            .nav-links li { margin: 15px 0; }
+            .nav-links li { margin: 12px 0; }
             .hero { padding: 150px 0 80px; }
             .hero h1 { font-size: 2.3rem; }
             .section-title h2 { font-size: 2rem; }
             .stats { flex-direction: column; gap: 25px; }
+            .stat-item h4 { font-size: 2rem; }
             .lead-form { padding: 30px; }
+            .gallery-filter { gap: 8px; }
+            .filter-btn { padding: 6px 16px; font-size: 0.9rem; }
+            .footer-contact p { font-size: 0.95rem; }
         }
     </style>
 </head>
@@ -487,9 +149,7 @@
                 <div class="logo-text">LD<span>Welding</span></div>
                 <div class="logo-subtitle">& Fabrication Co.</div>
             </div>
-            <button class="mobile-menu-btn" id="mobileMenuBtn">
-                <i class="fas fa-bars"></i>
-            </button>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><i class="fas fa-bars"></i></button>
             <ul class="nav-links" id="navLinks">
                 <li><a href="#home" class="active">Home</a></li>
                 <li><a href="#about">About</a></li>
@@ -516,32 +176,19 @@
     <!-- ABOUT SECTION -->
     <section class="about" id="about">
         <div class="container">
-            <div class="section-title">
-                <h2>Our Story & Expertise</h2>
-                <p>Licensed, insured, and committed to continuous improvement</p>
-            </div>
+            <div class="section-title"><h2>Our Story & Expertise</h2><p>Licensed, insured, and committed to continuous improvement</p></div>
             <div class="about-content">
                 <div class="about-img">
-                    <!-- Image placeholder - replace with actual image -->
-                    <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="LD Welding team at work">
+                    <img src="luiz diaz.png" alt="Luis Diaz, owner of LD Welding & Fabrication">
                 </div>
                 <div class="about-text">
                     <h3>Quality & Safety in Every Weld</h3>
                     <p>Founded in 2019 and led by Luis Diaz with 15 years of shipbuilding and repair experience, LD Welding & Fabrication Co. is a minority-owned business specializing in pipe welding, structural fabrication, modifications, and installations for the maritime industry.</p>
                     <p>We are proud VSRA members serving premier contractors at NASSCO/Norfolk, BAE Systems, MHI Ship Repair, and Naval Station Norfolk. Our 1,700 sq. ft Chesapeake facility is strategically located within a 15-mile radius of major shipyards.</p>
                     <div class="stats">
-                        <div class="stat-item">
-                            <h4>25+</h4>
-                            <p>Years Experience</p>
-                        </div>
-                        <div class="stat-item">
-                            <h4>100%</h4>
-                            <p>Insured & Licensed</p>
-                        </div>
-                        <div class="stat-item">
-                            <h4>1700+</h4>
-                            <p>Sq. Ft Facility</p>
-                        </div>
+                        <div class="stat-item"><h4>25+</h4><p>Years Experience</p></div>
+                        <div class="stat-item"><h4>100%</h4><p>Insured & Licensed</p></div>
+                        <div class="stat-item"><h4>1700+</h4><p>Sq. Ft Facility</p></div>
                     </div>
                 </div>
             </div>
@@ -551,29 +198,20 @@
     <!-- SERVICES SECTION -->
     <section class="services" id="services">
         <div class="container">
-            <div class="section-title">
-                <h2>Our Specialized Services</h2>
-                <p>Comprehensive welding and fabrication solutions for maritime and industrial clients</p>
-            </div>
+            <div class="section-title"><h2>Our Specialized Services</h2><p>Comprehensive welding and fabrication solutions for maritime and industrial clients</p></div>
             <div class="services-grid">
                 <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-pipe"></i>
-                    </div>
-                    <h3>Pipe Welding & Fitting</h3>
-                    <p>Expert pipe welding and fitting services meeting all industry standards and specifications for shipboard systems.</p>
-                </div>
+    <div class="service-icon"><i class="fas fa-tools"></i></div> <!-- Changed from fa-pipe to fa-tools -->
+    <h3>Pipe Welding & Fitting</h3>
+    <p>Expert pipe welding and fitting services meeting all industry standards and specifications for shipboard systems.</p>
+</div>
                 <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-industry"></i>
-                    </div>
+                    <div class="service-icon"><i class="fas fa-industry"></i></div>
                     <h3>Structural Fabrication</h3>
                     <p>Custom metal fabrication for structural components, modifications, and repairs with precision engineering.</p>
                 </div>
                 <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-ship"></i>
-                    </div>
+                    <div class="service-icon"><i class="fas fa-ship"></i></div>
                     <h3>Ship Repair & Modifications</h3>
                     <p>Comprehensive ship repair, retrofitting, and modification services for commercial and naval vessels.</p>
                 </div>
@@ -584,43 +222,31 @@
     <!-- GALLERY SECTION -->
     <section class="gallery" id="gallery">
         <div class="container">
-            <div class="section-title">
-                <h2>Project Gallery</h2>
-                <p>See our quality workmanship across various projects</p>
-            </div>
+            <div class="section-title"><h2>Project Gallery</h2><p>See our quality workmanship across various projects</p></div>
             <div class="gallery-filter">
                 <button class="filter-btn active" data-filter="all">All Projects</button>
                 <button class="filter-btn" data-filter="pipe">Pipe Welding</button>
                 <button class="filter-btn" data-filter="structural">Structural</button>
                 <button class="filter-btn" data-filter="ship">Ship Repair</button>
             </div>
-            <div class="gallery-grid">
-                <!-- Gallery items will be populated by JavaScript -->
-            </div>
+            <div class="gallery-grid"></div>
         </div>
     </section>
 
     <!-- CONTACT & MAP SECTION -->
     <section class="contact" id="contact">
         <div class="container">
-            <div class="section-title">
-                <h2>Contact Us</h2>
-                <p>Get in touch for a free consultation or quote</p>
-            </div>
+            <div class="section-title"><h2>Contact Us</h2><p>Get in touch for a free consultation or quote</p></div>
             <div class="contact-container">
                 <div class="contact-info">
                     <h3>Visit Our Facility</h3>
                     <div class="contact-detail">
                         <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
-                        <div>
-                            <h4>Main Office & Shop</h4>
-                            <p>801 Butler Street, Chesapeake, Virginia 23323</p>
-                        </div>
+                        <div><h4>Main Office & Shop</h4><p>801 Butler Street, Chesapeake, Virginia 23323</p></div>
                     </div>
                     <div class="contact-detail">
                         <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
-                        <div>
-                            <h4>Phone Numbers</h4>
+                        <div><h4>Phone Numbers</h4>
                             <p>Office: <a href="tel:757-485-3293">757-485-3293</a></p>
                             <p>Mobile: <a href="tel:757-831-2803">757-831-2803</a></p>
                             <p>Fax: 757-485-3256</p>
@@ -628,37 +254,28 @@
                     </div>
                     <div class="contact-detail">
                         <div class="contact-icon"><i class="fas fa-envelope"></i></div>
-                        <div>
-                            <h4>Email</h4>
-                            <p><a href="mailto:Dhaney1979@gmail.com">Dhaney1979@gmail.com</a></p>
-                        </div>
+                        <div><h4>Email</h4><p><a href="mailto:Dhaney1979@gmail.com">Dhaney1979@gmail.com</a></p></div>
                     </div>
                     <div class="contact-detail">
                         <div class="contact-icon"><i class="fas fa-clock"></i></div>
-                        <div>
-                            <h4>Business Hours</h4>
-                            <p>Mon-Fri: 9:00 AM - 5:00 PM</p>
-                            <p>Sat-Sun: By Appointment</p>
-                        </div>
+                        <div><h4>Business Hours</h4><p>Mon-Fri: 9:00 AM - 5:00 PM</p><p>Sat-Sun: By Appointment</p></div>
+                    </div>
+                    <!-- SIMPLE GOOGLE MAPS EMBED -->
+                    <div class="simple-map-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2034.8961749018!2d-76.2774353236452!3d36.78937497166699!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89babff8c5572c57%3A0x49e80b8d8e4e11b9!2s801%20Butler%20St%2C%20Chesapeake%2C%20VA%2023323%2C%20USA!5e0!3m2!1sen!2s!4v1712345678901!5m2!1sen!2s"
+                            allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade" title="LD Welding Location">
+                        </iframe>
                     </div>
                 </div>
                 <div class="lead-form">
                     <h3>Request a Quote</h3>
                     <form id="contactForm">
-                        <div class="form-group">
-                            <label for="name">Full Name *</label>
-                            <input type="text" id="name" class="form-control" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email Address *</label>
-                            <input type="email" id="email" class="form-control" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="phone">Phone Number *</label>
-                            <input type="tel" id="phone" class="form-control" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="service">Service Needed</label>
+                        <div class="form-group"><label for="name">Full Name *</label><input type="text" id="name" class="form-control" required></div>
+                        <div class="form-group"><label for="email">Email Address *</label><input type="email" id="email" class="form-control" required></div>
+                        <div class="form-group"><label for="phone">Phone Number *</label><input type="tel" id="phone" class="form-control" required></div>
+                        <div class="form-group"><label for="service">Service Needed</label>
                             <select id="service" class="form-control">
                                 <option value="">Select a service</option>
                                 <option value="pipe">Pipe Welding/Fitting</option>
@@ -667,21 +284,11 @@
                                 <option value="other">Other</option>
                             </select>
                         </div>
-                        <div class="form-group">
-                            <label for="message">Project Details *</label>
-                            <textarea id="message" class="form-control" required></textarea>
-                        </div>
-                        <button type="submit" class="btn" style="width:100%;">Submit Request</button>
+                        <div class="form-group"><label for="message">Project Details *</label><textarea id="message" class="form-control" required></textarea></div>
+                        <button type="submit" class="btn">Submit Request</button>
                     </form>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <!-- MAP SECTION -->
-    <section class="map-section">
-        <div class="container">
-            <div id="map"></div>
         </div>
     </section>
 
@@ -693,9 +300,12 @@
                     <div class="footer-logo">LD<span style="color:#f39c12">Welding</span></div>
                     <p>LD Welding & Fabrication Co. is committed to delivering defect-free, on-time products and services that satisfy our customers' needs in the maritime industry.</p>
                     <div class="social-links">
-                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=61554609054337" target="_blank" aria-label="Facebook" title="Visit our Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://wa.me/17578312803" target="_blank" aria-label="WhatsApp" title="Message us on WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
                     </div>
                 </div>
                 <div class="footer-links">
@@ -718,7 +328,7 @@
                 </div>
             </div>
             <div class="copyright">
-                <p>&copy; 2026 LD Welding & Fabrication Co. - All Rights Reserved. | Website designed for optimal user experience and SEO performance.</p>
+                <p>&copy; <span id="currentYear"></span> LD Welding & Fabrication Co. - All Rights Reserved.</p>
             </div>
         </div>
     </footer>
@@ -727,15 +337,10 @@
         // Mobile Navigation Toggle
         const mobileMenuBtn = document.getElementById('mobileMenuBtn');
         const navLinks = document.getElementById('navLinks');
-
         mobileMenuBtn.addEventListener('click', () => {
             navLinks.classList.toggle('active');
-            mobileMenuBtn.innerHTML = navLinks.classList.contains('active') 
-                ? '<i class="fas fa-times"></i>' 
-                : '<i class="fas fa-bars"></i>';
+            mobileMenuBtn.innerHTML = navLinks.classList.contains('active') ? '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
         });
-
-        // Close mobile menu when clicking a link
         document.querySelectorAll('.nav-links a').forEach(link => {
             link.addEventListener('click', () => {
                 navLinks.classList.remove('active');
@@ -757,23 +362,20 @@
 
         // Gallery Filtering
         const galleryData = [
-            { src: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80', category: 'pipe', title: 'Pipeline Installation' },
-            { src: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w-800&q=80', category: 'structural', title: 'Structural Beam Fabrication' },
-            { src: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80', category: 'ship', title: 'Ship Hull Repair' },
-            { src: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80', category: 'pipe', title: 'Marine Pipe System' },
-            { src: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80', category: 'structural', title: 'Custom Metal Fabrication' },
-            { src: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80', category: 'ship', title: 'Deck Modification' }
+            { src: 'images/1.jpg', category: 'pipe', title: 'Custom Pipe Fabrication for Naval Systems' },
+            { src: 'images/2.jpg', category: 'structural', title: 'Structural Repair on Commercial Vessel' },
+            { src: 'images/s1.jpg', category: 'ship', title: 'Shipboard Modification at NASSCO Norfolk' },
+            { src: 'images/example.jpg', category: 'pipe', title: 'High-Pressure Pipeline Installation' },
+            { src: 'images/workshop.jpg', category: 'structural', title: 'Fabricated Support Structure' },
+            { src: 'images/7.jpg', category: 'ship', title: 'Deck Plate Welding & Repair' }
         ];
-
         const galleryGrid = document.querySelector('.gallery-grid');
         const filterBtns = document.querySelectorAll('.filter-btn');
-
+        
         function renderGallery(filter = 'all') {
             galleryGrid.innerHTML = '';
-            const filteredData = filter === 'all' 
-                ? galleryData 
-                : galleryData.filter(item => item.category === filter);
-
+            const filteredData = filter === 'all' ? galleryData : galleryData.filter(item => item.category === filter);
+            
             filteredData.forEach(item => {
                 const galleryItem = document.createElement('div');
                 galleryItem.className = 'gallery-item';
@@ -787,7 +389,7 @@
                 galleryGrid.appendChild(galleryItem);
             });
         }
-
+        
         filterBtns.forEach(btn => {
             btn.addEventListener('click', () => {
                 filterBtns.forEach(b => b.classList.remove('active'));
@@ -795,93 +397,30 @@
                 renderGallery(btn.getAttribute('data-filter'));
             });
         });
-
+        
         // Initial gallery render
         renderGallery();
 
         // Contact Form Submission
-        const contactForm = document.getElementById('contactForm');
-        contactForm.addEventListener('submit', function(e) {
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
             e.preventDefault();
-            
-            // In a real implementation, this would send data to a server
-            // For now, we'll show a success message
             alert('Thank you! Your quote request has been submitted. We will contact you within 24 hours.');
-            contactForm.reset();
-            
-            // Here you would typically send the form data to your server
-            // Example: fetch('/submit-form', { method: 'POST', body: new FormData(this) })
+            this.reset();
         });
 
-        // Initialize Google Map
-        function initMap() {
-            // Chesapeake, VA coordinates
-            const location = { lat: 36.7682, lng: -76.2875 };
-            const map = new google.maps.Map(document.getElementById("map"), {
-                zoom: 14,
-                center: location,
-                styles: [
-                    { elementType: "geometry", stylers: [{ color: "#f5f5f5" }] },
-                    { elementType: "labels.text.stroke", stylers: [{ color: "#f5f5f5" }] },
-                    { elementType: "labels.text.fill", stylers: [{ color: "#616161" }] }
-                ]
-            });
-            const marker = new google.maps.Marker({
-                position: location,
-                map: map,
-                title: "LD Welding & Fabrication Co.",
-                icon: {
-                    path: google.maps.SymbolPath.CIRCLE,
-                    scale: 10,
-                    fillColor: "#f39c12",
-                    fillOpacity: 1,
-                    strokeWeight: 2,
-                    strokeColor: "#ffffff"
-                }
-            });
-            
-            const infoWindow = new google.maps.InfoWindow({
-                content: `
-                    <div style="padding:10px;">
-                        <h3 style="margin:0;color:#0a2b5a;">LD Welding & Fabrication</h3>
-                        <p style="margin:5px 0;">801 Butler Street</p>
-                        <p style="margin:5px 0;">Chesapeake, VA 23323</p>
-                        <a href="https://maps.google.com/?q=801+Butler+Street+Chesapeake+VA" target="_blank" style="color:#f39c12;">Get Directions</a>
-                    </div>
-                `
-            });
-            
-            marker.addListener("click", () => {
-                infoWindow.open(map, marker);
-            });
-        }
-
-        // Load Google Maps API
-        function loadGoogleMaps() {
-            const script = document.createElement('script');
-            script.src = `https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap`;
-            script.defer = true;
-            script.async = true;
-            document.head.appendChild(script);
-        }
-
-        // Load map when page is ready
-        if (document.getElementById('map')) {
-            loadGoogleMaps();
-        }
+        // Set current year in footer
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
 
         // Smooth scrolling for anchor links
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function(e) {
-                e.preventDefault();
                 const targetId = this.getAttribute('href');
                 if(targetId === '#') return;
-                
                 const targetElement = document.querySelector(targetId);
                 if(targetElement) {
-                    window.scrollTo({
-                        top: targetElement.offsetTop - 80,
-                        behavior: 'smooth'
+                    window.scrollTo({ 
+                        top: targetElement.offsetTop - 80, 
+                        behavior: 'smooth' 
                     });
                 }
             });
