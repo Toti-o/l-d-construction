@@ -30,7 +30,7 @@ window.addEventListener('scroll', () => {
     }
 });
 
-// Gallery data + filtering
+// Gallery data + filtering (only on projects.html)
 const galleryData = [
     { src: 'images/1.jpg', category: 'pipe', title: 'Custom Pipe Fabrication for Naval Systems', tag: 'Pipe Welding' },
     { src: 'images/2.jpg', category: 'structural', title: 'Structural Repair on Commercial Vessel', tag: 'Structural' },
@@ -61,7 +61,6 @@ function renderGallery(filter = 'all') {
         `;
         galleryGrid.appendChild(el);
     });
-    // Trigger reveal animation for newly added items
     requestAnimationFrame(() => {
         galleryGrid.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
     });
@@ -69,20 +68,12 @@ function renderGallery(filter = 'all') {
 
 filterBtns.forEach(btn => {
     btn.addEventListener('click', () => {
-        filterBtns.forEach(b => {
-            b.classList.remove('active');
-            b.style.background = 'none';
-            b.style.color = 'inherit';
-            b.style.borderColor = '#ddd';
-        });
+        filterBtns.forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
-        btn.style.background = 'var(--accent-weld)';
-        btn.style.color = '#fff';
-        btn.style.borderColor = 'var(--accent-weld)';
         renderGallery(btn.getAttribute('data-filter'));
     });
 });
-renderGallery();
+if (galleryGrid) renderGallery();
 
 // Quote form
 const quoteForm = document.getElementById('quoteForm');
@@ -91,6 +82,16 @@ if (quoteForm) {
         e.preventDefault();
         alert('Thank you! Your quote request has been submitted. We will contact you within 24 hours.');
         quoteForm.reset();
+    });
+}
+
+// Contact form (contact.html)
+const contactForm = document.getElementById('contactForm');
+if (contactForm) {
+    contactForm.addEventListener('submit', e => {
+        e.preventDefault();
+        alert('Thank you! Your message has been sent. We will contact you within 24 hours.');
+        contactForm.reset();
     });
 }
 
