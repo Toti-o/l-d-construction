@@ -13,7 +13,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800;14..32,900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
 <link rel="stylesheet" href="styles.css" />
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,7 +40,7 @@
 
 <header class="navbar" id="navbar" role="navigation">
     <div class="container">
-        <a href="#hero" class="nav-logo">
+        <a href="index.html" class="nav-logo">
             <img src="logo.png" alt="LD Welding & Fabrication Co." class="nav-logo-img" />
             <span class="logo-text">LD<span class="brand-span">WELDING</span></span>
         </a>
@@ -49,12 +48,11 @@
             <span></span><span></span><span></span>
         </button>
         <nav class="nav-links" id="navLinks" role="menu">
-            <a href="#services">Services</a>
-            <a href="#pricing">Capabilities</a>
-            <a href="#work">Projects</a>
-            <a href="#about">About</a>
-            <a href="#testimonials">Reviews</a>
-            <a href="#quote" class="nav-cta">Request Quote</a>
+            <a href="services.html">Services</a>
+            <a href="projects.html">Projects</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="quote.html" class="nav-cta">Request Quote</a>
         </nav>
     </div>
 </header>
@@ -86,7 +84,7 @@
             <h1>Precision Welding for <span class="highlight">Maritime Excellence.</span></h1>
             <p><strong>LD Welding & Fabrication Co.</strong> delivers defect-free, on-time ship repair and metal fabrication services to prime contractors and shipyards across Hampton Roads and Florida.</p>
             <div class="hero-actions">
-                <a href="#quote" class="btn btn-primary">Request a Quote</a>
+                <a href="quote.html" class="btn btn-primary">Request a Quote</a>
                 <a href="tel:7574853293" class="btn btn-outline">Call 757-485-3293</a>
             </div>
             <div class="hero-meta">
@@ -116,13 +114,14 @@
                     <div class="stat"><div class="num">15</div><div class="label">Mile Radius</div></div>
                     <div class="stat"><div class="num">VA</div><div class="label">& FL Served</div></div>
                 </div>
-                <a href="#quote" class="btn btn-primary full-width" style="margin-top: 18px;">Get Your Quote</a>
+                <a href="quote.html" class="btn btn-primary full-width" style="margin-top: 18px;">Get Your Quote</a>
             </div>
         </div>
     </div>
 </section>
 
-<section id="services" class="section-padding">
+<!-- SERVICES PREVIEW -->
+<section class="section-padding">
     <div class="container">
         <div class="text-center reveal">
             <span class="section-label">What We Do</span>
@@ -130,14 +129,27 @@
             <p class="section-subtitle mx-auto">Comprehensive welding and fabrication solutions for maritime and industrial clients.</p>
         </div>
         <div class="services-grid">
-            <div class="service-card reveal"><h4>🔧 Pipe Welding & Fitting</h4><p>Expert pipe welding and fitting services meeting all industry standards and specifications for shipboard systems.</p></div>
-            <div class="service-card reveal"><h4>🏗️ Structural Fabrication</h4><p>Custom metal fabrication for structural components, modifications, and repairs with precision engineering.</p></div>
-            <div class="service-card reveal"><h4>🚢 Ship Repair & Modifications</h4><p>Comprehensive ship repair, retrofitting, and modification services for commercial and naval vessels.</p></div>
+            <div class="service-card reveal">
+                <h4>🔧 Pipe Welding & Fitting</h4>
+                <p>Expert pipe welding and fitting services meeting all industry standards and specifications for shipboard systems.</p>
+                <a href="services.html#pipe" class="service-link">Learn more →</a>
+            </div>
+            <div class="service-card reveal">
+                <h4>🏗️ Structural Fabrication</h4>
+                <p>Custom metal fabrication for structural components, modifications, and repairs with precision engineering.</p>
+                <a href="services.html#structural" class="service-link">Learn more →</a>
+            </div>
+            <div class="service-card reveal">
+                <h4>🚢 Ship Repair & Modifications</h4>
+                <p>Comprehensive ship repair, retrofitting, and modification services for commercial and naval vessels.</p>
+                <a href="services.html#ship" class="service-link">Learn more →</a>
+            </div>
         </div>
     </div>
 </section>
 
-<section id="pricing" class="section-padding pricing-section">
+<!-- CAPABILITIES -->
+<section class="section-padding pricing-section">
     <div class="container">
         <div class="text-center reveal">
             <span class="section-label">Capabilities</span>
@@ -154,7 +166,7 @@
                     <li>✅ High-pressure & critical systems</li>
                     <li>✅ Certified welders</li>
                 </ul>
-                <a href="#quote" class="btn btn-primary full-width">Request Pipe Welding</a>
+                <a href="quote.html" class="btn btn-primary full-width">Request Pipe Welding</a>
             </div>
             <div class="pricing-card featured reveal">
                 <div class="pricing-tag gold">Most Requested</div>
@@ -165,54 +177,68 @@
                     <li>✅ Ship repair & retrofitting</li>
                     <li>✅ Modifications & installations</li>
                 </ul>
-                <a href="#quote" class="btn btn-primary full-width">Request Full Scope</a>
+                <a href="quote.html" class="btn btn-primary full-width">Request Full Scope</a>
             </div>
         </div>
         <p class="pricing-note reveal">*Serving NASSCO/Norfolk, BAE Systems, MHI Ship Repair, and Naval Station Norfolk.</p>
     </div>
 </section>
 
-<section id="work" class="section-padding">
+<!-- PROJECTS PREVIEW -->
+<section class="section-padding">
     <div class="container">
         <div class="text-center reveal">
             <span class="section-label">Our Work</span>
-            <h2 class="section-title">Project <span class="highlight">Gallery</span></h2>
-            <p class="section-subtitle mx-auto">See our quality workmanship across various projects.</p>
+            <h2 class="section-title">Recent <span class="highlight">Projects</span></h2>
+            <p class="section-subtitle mx-auto">A sample of our quality workmanship across pipe, structural, and ship repair projects.</p>
         </div>
-        <div class="gallery-filter" style="display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:40px;">
-            <button class="filter-btn active" data-filter="all" style="padding:8px 20px;background:none;border:1px solid #ddd;border-radius:30px;cursor:pointer;font-weight:500;">All Projects</button>
-            <button class="filter-btn" data-filter="pipe" style="padding:8px 20px;background:none;border:1px solid #ddd;border-radius:30px;cursor:pointer;font-weight:500;">Pipe Welding</button>
-            <button class="filter-btn" data-filter="structural" style="padding:8px 20px;background:none;border:1px solid #ddd;border-radius:30px;cursor:pointer;font-weight:500;">Structural</button>
-            <button class="filter-btn" data-filter="ship" style="padding:8px 20px;background:none;border:1px solid #ddd;border-radius:30px;cursor:pointer;font-weight:500;">Ship Repair</button>
+        <div class="work-grid">
+            <div class="work-item reveal">
+                <div class="work-image"><img src="images/1.jpg" alt="Custom Pipe Fabrication for Naval Systems" /></div>
+                <div class="work-info"><span class="tag">Pipe Welding</span><h4>Custom Pipe Fabrication for Naval Systems</h4></div>
+            </div>
+            <div class="work-item reveal">
+                <div class="work-image"><img src="images/2.jpg" alt="Structural Repair on Commercial Vessel" /></div>
+                <div class="work-info"><span class="tag">Structural</span><h4>Structural Repair on Commercial Vessel</h4></div>
+            </div>
+            <div class="work-item reveal">
+                <div class="work-image"><img src="images/s1.jpg" alt="Shipboard Modification at NASSCO Norfolk" /></div>
+                <div class="work-info"><span class="tag">Ship Repair</span><h4>Shipboard Modification at NASSCO Norfolk</h4></div>
+            </div>
         </div>
-        <div class="work-grid" id="galleryGrid"></div>
-        <div class="google-reviews-link reveal" style="text-align:center;margin-top:40px;">
-            <a href="#quote" class="btn btn-outline">Request a Quote Like This</a>
+        <div class="text-center" style="margin-top: 36px;">
+            <a href="projects.html" class="btn btn-outline">View Full Gallery</a>
         </div>
     </div>
 </section>
 
-<section id="about" class="section-padding">
+<!-- WHY US -->
+<section class="section-padding" style="background: var(--light-bg);">
     <div class="container">
         <div class="text-center reveal">
-            <span class="section-label">About Us</span>
-            <h2 class="section-title">Our Story & <span class="highlight">Expertise</span></h2>
-            <p class="section-subtitle mx-auto">Licensed, insured, and committed to continuous improvement.</p>
+            <span class="section-label">Why LD Welding</span>
+            <h2 class="section-title">Built on <span class="highlight">Trust & Precision</span></h2>
+            <p class="section-subtitle mx-auto">What sets us apart on every job.</p>
         </div>
-        <div class="about-grid">
-            <div class="about-text reveal">
-                <p><span class="highlight">LD Welding & Fabrication Co.</span> was founded in 2019 and is led by Luis Diaz with 15 years of shipbuilding and repair experience. We are a minority-owned business specializing in pipe welding, structural fabrication, modifications, and installations for the maritime industry.</p>
-                <p>We are proud VSRA members serving premier contractors at NASSCO/Norfolk, BAE Systems, MHI Ship Repair, and Naval Station Norfolk. Our 1,700 sq. ft. Chesapeake facility is strategically located within a 15-mile radius of major shipyards.</p>
-                <p>We are committed to delivering defect-free, on-time products and services that satisfy our customers' needs in the maritime industry.</p>
+        <div class="services-grid">
+            <div class="service-card reveal">
+                <h4>✓ Defect-Free Work</h4>
+                <p>Every weld is inspected to meet or exceed your specifications — no rework, no surprises.</p>
             </div>
-            <div class="about-image reveal">
-                <img src="luiz diaz.png" alt="Luis Diaz, owner of LD Welding & Fabrication" class="about-logo-card" />
+            <div class="service-card reveal">
+                <h4>✓ On-Time Delivery</h4>
+                <p>We understand shipyard schedules. Our crews mobilize fast and hit deadlines.</p>
+            </div>
+            <div class="service-card reveal">
+                <h4>✓ Prime Contractor Ready</h4>
+                <p>Licensed, insured, and experienced working directly with NASSCO, BAE, MHI, and Naval Station Norfolk.</p>
             </div>
         </div>
     </div>
 </section>
 
-<section id="testimonials" class="section-padding">
+<!-- TESTIMONIALS -->
+<section class="section-padding">
     <div class="container">
         <div class="text-center reveal">
             <span class="section-label">Reviews</span>
@@ -236,95 +262,53 @@
                 <div class="review-meta"><span class="name">— Marine Engineer</span><span class="detail">Chesapeake, VA</span></div>
             </div>
         </div>
-        <div class="google-reviews-link reveal" style="text-align:center;margin-top:40px;">
-            <a href="#quote" class="btn btn-outline">Request Your Quote</a>
-        </div>
     </div>
 </section>
 
-<section id="quote" class="section-padding quote-section">
+<!-- CTA -->
+<section class="section-padding quote-section">
     <div class="container">
         <div class="quote-card reveal">
             <div class="text-center">
-                <span class="section-label">Fast Quote</span>
-                <h2 class="section-title">Request a <span class="highlight">Quote Today</span></h2>
-                <p class="section-subtitle mx-auto">Fill this out and our team will respond within 24 hours.</p>
+                <span class="section-label">Get Started</span>
+                <h2 class="section-title">Ready to <span class="highlight">Work With Us?</span></h2>
+                <p class="section-subtitle mx-auto">Tell us about your project and we'll get back to you within 24 hours.</p>
             </div>
-            <form id="quoteForm" class="quote-form">
-                <div class="form-row">
-                    <div>
-                        <label for="name">Full Name *</label>
-                        <input type="text" id="name" required placeholder="John Smith" />
-                    </div>
-                    <div>
-                        <label for="phone">Phone *</label>
-                        <input type="tel" id="phone" required placeholder="(757) 555-0123" />
-                    </div>
-                </div>
-                <div class="form-row">
-                    <div>
-                        <label for="email">Email Address *</label>
-                        <input type="email" id="email" required placeholder="john@company.com" />
-                    </div>
-                    <div>
-                        <label for="serviceType">Service Needed</label>
-                        <select id="serviceType">
-                            <option>Pipe Welding & Fitting</option>
-                            <option>Structural Fabrication</option>
-                            <option>Ship Repair & Modifications</option>
-                            <option>Other</option>
-                        </select>
-                    </div>
-                </div>
-                <div>
-                    <label for="details">Project Details *</label>
-                    <textarea id="details" rows="3" required placeholder="Describe your project, vessel, location, and timeline..."></textarea>
-                </div>
-                <div class="form-actions">
-                    <button type="submit" class="btn btn-primary">Submit Request</button>
-                    <a href="mailto:Dhaney1979@gmail.com" class="btn btn-outline-dark">Email Us Directly</a>
-                </div>
-            </form>
+            <div class="text-center">
+                <a href="quote.html" class="btn btn-primary">Request a Quote</a>
+                <a href="tel:7574853293" class="btn btn-outline-dark" style="margin-left: 10px;">Call 757-485-3293</a>
+            </div>
         </div>
     </div>
 </section>
 
-<section id="map" class="section-padding">
-    <div class="container">
-        <div class="text-center reveal">
-            <span class="section-label">Where We Work</span>
-            <h2 class="section-title">Serving <span class="highlight">Hampton Roads & Florida</span></h2>
-            <p class="section-subtitle mx-auto">Strategically located within a 15-mile radius of major shipyards.</p>
-        </div>
-        <div class="map-wrapper reveal">
-            <iframe src="https://www.google.com/maps?q=801+Butler+St,+Chesapeake,+VA+23323&output=embed" loading="lazy" title="LD Welding Location"></iframe>
-        </div>
-    </div>
-</section>
-
+<!-- FOOTER -->
 <footer class="footer">
     <div class="container">
         <div class="footer-grid">
             <div class="footer-brand">
                 <div class="logo">LD <span>WELDING</span></div>
                 <p>LD Welding & Fabrication Co. is committed to delivering defect-free, on-time products and services that satisfy our customers' needs in the maritime industry.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/profile.php?id=61554609054337" target="_blank" aria-label="Facebook" title="Visit our Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://wa.me/17578312803" target="_blank" aria-label="WhatsApp" title="Message us on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
             </div>
             <div>
                 <h4>Services</h4>
                 <ul>
-                    <li><a href="#services">Pipe Welding & Fitting</a></li>
-                    <li><a href="#services">Structural Fabrication</a></li>
-                    <li><a href="#services">Ship Repair & Modifications</a></li>
+                    <li><a href="services.html#pipe">Pipe Welding & Fitting</a></li>
+                    <li><a href="services.html#structural">Structural Fabrication</a></li>
+                    <li><a href="services.html#ship">Ship Repair & Modifications</a></li>
                 </ul>
             </div>
             <div>
                 <h4>Quick Links</h4>
                 <ul>
-                    <li><a href="#pricing">Capabilities</a></li>
-                    <li><a href="#work">Projects</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#testimonials">Reviews</a></li>
-                    <li><a href="#quote">Request Quote</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="quote.html">Request Quote</a></li>
                 </ul>
             </div>
             <div>
@@ -342,9 +326,7 @@
         </div>
         <div class="footer-bottom">
             <span>© <span id="currentYear"></span> LD Welding & Fabrication Co. All rights reserved.</span>
-            <div class="footer-social">
-                <span>Licensed & Insured · VSRA Member</span>
-            </div>
+            <div class="footer-social"><span>Licensed & Insured · VSRA Member</span></div>
         </div>
     </div>
 </footer>
